@@ -12,9 +12,9 @@
 [![X](https://img.shields.io/badge/X-@pinggmofficial-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pinggmofficial)
 [![Blog](https://img.shields.io/badge/Blog-blog.pinggm.com-B84017?style=for-the-badge&logo=bookstack&logoColor=white)](https://blog.pinggm.com)
 
-![Networks](https://img.shields.io/badge/EVM_networks-49-E95D2D?style=flat-square)
-![Mainnets](https://img.shields.io/badge/mainnets-37-1e293b?style=flat-square)
-![Testnets](https://img.shields.io/badge/testnets-12-64748b?style=flat-square)
+![Networks](https://img.shields.io/badge/EVM_networks-50-E95D2D?style=flat-square)
+![Mainnets](https://img.shields.io/badge/mainnets-36-1e293b?style=flat-square)
+![Testnets](https://img.shields.io/badge/testnets-14-64748b?style=flat-square)
 ![Non-custodial](https://img.shields.io/badge/non--custodial-✓-16a34a?style=flat-square)
 
 </div>
@@ -28,6 +28,7 @@
 | ☀️ | **Daily on-chain GM** | Send one GM per network per day (resets at 00:00 UTC). The PingGM contract records it on the chain you pick, building a public, verifiable activity record and a GM streak. | [**Send GM →**](https://pinggm.com/) |
 | 📜 | **Smart contract deploy** | One wallet transaction deploys PingGM's Proof of Deployment contract on any supported EVM chain, giving you an on-chain deployment record. | [**Deploy →**](https://pinggm.com/deploy) |
 | 🪙 | **Base B20 token launcher** | Create a B20 Asset or Stablecoin on Base Mainnet or Base Sepolia through Base's canonical B20 factory. No PingGM launch fee; you only pay gas. | [**Launch →**](https://pinggm.com/launch-base-b20-token) |
+| 📊 | **Profile dashboard** | Connect your wallet to see today's GM and deploy status on every network, plus your GM and deploy history, an activity heatmap and your referral stats. | [**Open →**](https://pinggm.com/profile) |
 | 🤝 | **Referral rewards** | Share your link and earn recurring rewards (currently **15%**, set in the smart contract) on qualifying GM and deploy fees, paid instantly in the same gas coin. | [**Refer →**](https://pinggm.com/referral) |
 
 ## 🚀 How it works
@@ -39,30 +40,30 @@
 
 ## 💸 Fees
 
-Each GM and deployment costs a small **PingGM fee**, read from the contract on the selected chain, **plus network gas**. Both are paid in the chain's native coin and shown in your wallet before you approve. Testnets only need free faucet tokens.
+Each GM and deployment costs a small **PingGM fee**, read from the contract on the selected chain, **plus network gas**. Both are paid in the chain's native coin and shown in your wallet before you approve. Testnets only need free faucet tokens. Compare current fees on every network, in each gas token and in US dollars, on the [fees page](https://pinggm.com/fees).
 
 ## 🌐 Supported networks
 
 <table>
 <tr>
-<th align="left">Mainnets (37)</th>
-<th align="left">Testnets (12)</th>
+<th align="left">Mainnets (36)</th>
+<th align="left">Testnets (14)</th>
 </tr>
 <tr valign="top">
 <td>
 
-Ethereum · Base · Arbitrum · Optimism · Polygon · BNB Chain · opBNB · Avalanche · Linea · zkSync · Ink · Soneium · Unichain · Worldchain · Zora · Mantle · Lisk · Fraxtal · Lens · HyperEVM · Plume · XRPL EVM · DATA Network (Story) · Katana · Gravity · 0G · Plasma · BOB · Superseed · Somnia · Abstract · Taiko · Gnosis · X Layer · Berachain · SEI · Tempo
+Ethereum · Base · Arbitrum · Optimism · Polygon · BNB Chain · opBNB · Avalanche · Linea · zkSync · Ink · Soneium · Unichain · Worldchain · Zora · Mantle · Fraxtal · Lens · HyperEVM · Plume · XRPL EVM · DATA Network (Story) · Katana · Gravity · 0G · Plasma · BOB · Somnia · Abstract · Taiko · Gnosis · X Layer · Berachain · SEI · Tempo · Robinhood Chain
 
 </td>
 <td>
 
-Sepolia · Base Sepolia · GIWA Sepolia · Arc Testnet · Robinhood Testnet · Push Chain Testnet · ZenChain Testnet · KiteAI · Pharos Atlantic · Kii Oro · OPN Testnet · Neura Testnet
+Sepolia · Base Sepolia · GIWA Sepolia · Arc Testnet · Robinhood Testnet · Push Chain Testnet · KiteAI · Pharos Atlantic · Kii Oro · OPN Testnet · DogeOS Testnet · QMS Testnet · Maroo Testnet · SimpleChain Testnet
 
 </td>
 </tr>
 </table>
 
-> The live list is always on [pinggm.com](https://pinggm.com) and [pinggm.com/deploy](https://pinggm.com/deploy).
+> The live list is always on [pinggm.com](https://pinggm.com) and [pinggm.com/deploy](https://pinggm.com/deploy). Chain IDs, RPC URLs, faucets and setup steps are in the [network guides](https://pinggm.com/networks).
 
 ## 🔒 Safety
 
@@ -75,6 +76,8 @@ Sepolia · Base Sepolia · GIWA Sepolia · Arc Testnet · Robinhood Testnet · P
 | | |
 |---|---|
 | 🌐 **App** | [pinggm.com](https://pinggm.com) |
+| 🧭 **Network guides** | [pinggm.com/networks](https://pinggm.com/networks) |
+| 💸 **Fees** | [pinggm.com/fees](https://pinggm.com/fees) |
 | ❓ **FAQ** | [pinggm.com/faq](https://pinggm.com/faq) |
 | ℹ️ **About** | [pinggm.com/about](https://pinggm.com/about) |
 | 📝 **Blog** | [blog.pinggm.com](https://blog.pinggm.com) |
