@@ -12,9 +12,9 @@
 [![X](https://img.shields.io/badge/X-@pinggmofficial-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pinggmofficial)
 [![Blog](https://img.shields.io/badge/Blog-blog.pinggm.com-B84017?style=for-the-badge&logo=bookstack&logoColor=white)](https://blog.pinggm.com)
 
-![Networks](https://img.shields.io/badge/EVM_networks-50-E95D2D?style=flat-square)
-![Mainnets](https://img.shields.io/badge/mainnets-36-1e293b?style=flat-square)
-![Testnets](https://img.shields.io/badge/testnets-14-64748b?style=flat-square)
+![Networks](badges/networks.svg)
+![Mainnets](badges/mainnets.svg)
+![Testnets](badges/testnets.svg)
 ![Non-custodial](https://img.shields.io/badge/non--custodial-✓-16a34a?style=flat-square)
 
 </div>
